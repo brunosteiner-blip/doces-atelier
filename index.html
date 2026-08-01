@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doces Atelier</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🍰 Doces Atelier 🍨</h1>
+
+        <h2>Seja Bem-vindo(a)!</h2>
+
+        <p>Escolha o número da sua comanda:</p>
+
+        <div class="comandas">
+
+            <button onclick="abrirComanda(1)">Comanda 1</button>
+
+            <button onclick="abrirComanda(2)">Comanda 2</button>
+
+            <button onclick="abrirComanda(3)">Comanda 3</button>
+
+            <button onclick="abrirComanda(4)">Comanda 4</button>
+
+            <button onclick="abrirComanda(5)">Comanda 5</button>
+
+        </div>
+
+    </div>
+
+    <script>
+        function abrirComanda(numero){
+
+            localStorage.setItem("comanda", numero);
+
+            window.location.href = "produtos.html";
+
+        }
+    </script>
+
+</body>
+</html>

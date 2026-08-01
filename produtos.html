@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Doces Atelier</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🍰 Doces Atelier 🍨</h1>
+
+        <h2>Escolha seus produtos</h2>
+
+        <h3>Comanda <span id="comanda"></span></h3>
+
+        <!-- BOLOS -->
+
+        <h2 class="categoria">🍰 Bolos - R$ 8,00</h2>
+
+        <div class="produto">
+
+            <div class="info">
+                <h3>Bolo de Chocolate</h3>
+                <p>R$ 8,00</p>
+            </div>
+
+            <div class="controle">
+                <button onclick="diminuir(0)">-</button>
+                <span id="qtd0">0</span>
+                <button onclick="aumentar(0)">+</button>
+            </div>
+
+        </div>
+
+        <div class="produto">
+
+            <div class="info">
+                <h3>Bolo de Morango</h3>
+                <p>R$ 8,00</p>
+            </div>
+
+            <div class="controle">
+                <button onclick="diminuir(1)">-</button>
+                <span id="qtd1">0</span>
+                <button onclick="aumentar(1)">+</button>
+            </div>
+
+        </div>
+
+        <div class="produto">
+
+            <div class="info">
+                <h3>Bolo de Cenoura</h3>
+                <p>R$ 8,00</p>
+            </div>
+
+            <div class="controle">
+                <button onclick="diminuir(2)">-</button>
+                <span id="qtd2">0</span>
+                <button onclick="aumentar(2)">+</button>
+            </div>
+
+        </div>
+
+        <div class="produto">
+
+            <div class="info">
+                <h3>Bolo Prestígio</h3>
+                <p>R$ 8,00</p>
+            </div>
+
+            <div class="controle">
+                <button onclick="diminuir(3)">-</button>
+                <span id="qtd3">0</span>
+                <button onclick="aumentar(3)">+</button>
+            </div>
+
+        </div>
+
+        <div class="produto">
+
+            <div class="info">
+                <h3>Bolo Red Velvet</h3>
+                <p>R$ 8,00</p>
+            </div>
+
+            <div class="controle">
+                <button onclick="diminuir(4)">-</button>
+                <span id="qtd4">0</span>
+                <button onclick="aumentar(4)">+</button>
+            </div>
+
+        </div>
+
+        <!-- MILK SHAKES -->
+
+        <h2 class="categoria">🥤 Milk Shakes - R$ 12,00</h2>
+
+        <div class="produto">
+
+            <div class="info">
+                <h3>Milk Shake de Chocolate</h3>
+                <p>R$ 12,00</p>
+            </div>
+
+            <div class="controle">
+                <button onclick="diminuir(5)">-</button>
+                <span id="qtd5">0</span>
+                <button onclick="aumentar(5)">+</button>
+            </div>
+
+        </div>
+
+        <div class="produto">
+
+            <div class="info">
+                <h3>Milk Shake de Morango</h3>
+                <p>R$ 12,00</p>
+            </div>
+
+            <div class="controle">
+                <button onclick="diminuir(6)">-</button>
+                <span id="qtd6">0</span>
+                <button onclick="aumentar(6)">+</button>
+            </div>
+
+        </div>
+
+        <div class="produto">
+
+            <div class="info">
+                <h3>Milk Shake de Ovomaltine</h3>
+                <p>R$ 12,00</p>
+            </div>
+
+            <div class="controle">
+                <button onclick="diminuir(7)">-</button>
+                <span id="qtd7">0</span>
+                <button onclick="aumentar(7)">+</button>
+            </div>
+
+        </div>
+
+        <div class="produto">
+
+            <div class="info">
+                <h3>Milk Shake de Baunilha</h3>
+                <p>R$ 12,00</p>
+            </div>
+
+            <div class="controle">
+                <button onclick="diminuir(8)">-</button>
+                <span id="qtd8">0</span>
+                <button onclick="aumentar(8)">+</button>
+            </div>
+
+        </div>
+
+        <!-- SORVETES -->
+
+        <h2 class="categoria">🍦 Sorvetes - R$ 5,00</h2>
+
+        <div class="produto">
+
+            <div class="info">
+                <h3>Sorvete de Chocolate</h3>
+                <p>R$ 5,00</p>
+            </div>
+
+            <div class="controle">
+                <button onclick="diminuir(9)">-</button>
+                <span id="qtd9">0</span>
+                <button onclick="aumentar(9)">+</button>
+            </div>
+
+        </div>
+
+        <div class="produto">
+
+            <div class="info">
+                <h3>Sorvete de Morango</h3>
+                <p>R$ 5,00</p>
+            </div>
+
+            <div class="controle">
+                <button onclick="diminuir(10)">-</button>
+                <span id="qtd10">0</span>
+                <button onclick="aumentar(10)">+</button>
+            </div>
+
+        </div>
+
+        <div class="produto">
+
+            <div class="info">
+                <h3>Sorvete de Baunilha</h3>
+                <p>R$ 5,00</p>
+            </div>
+
+            <div class="controle">
+                <button onclick="diminuir(11)">-</button>
+                <span id="qtd11">0</span>
+                <button onclick="aumentar(11)">+</button>
+            </div>
+
+        </div>
+
+        <div class="produto">
+
+            <div class="info">
+                <h3>Sorvete de Menta</h3>
+                <p>R$ 5,00</p>
+            </div>
+
+            <div class="controle">
+                <button onclick="diminuir(12)">-</button>
+                <span id="qtd12">0</span>
+                <button onclick="aumentar(12)">+</button>
+            </div>
+
+        </div>
+
+        <br><br>
+
+        <h2 id="total">Total: R$ 0,00</h2>
+
+        <button class="pedir" onclick="finalizarPedido()">
+            PEDIR
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pedido Finalizado</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container" style="text-align:center;">
+
+<h1>🍰 Doces Atelier 🍨</h1>
+
+<h2>Seu pedido está sendo preparado!</h2>
+
+<h3>Obrigado(a) pela compra.</h3>
+
+<p>
+Comanda:
+<strong id="numeroComanda"></strong>
+</p>
+
+<h2>
+Valor Total:
+R$ <span id="valorTotal"></span>
+</h2>
+
+<button class="voltar" onclick="voltarInicio()">
+Voltar ao início
+</button>
+
+</div>
+
+<script>
+
+let comanda = localStorage.getItem("comanda");
+let total = localStorage.getItem("totalPedido");
+
+document.getElementById("numeroComanda").innerHTML = comanda;
+document.getElementById("valorTotal").innerHTML = total;
+
+function voltarInicio(){
+
+    localStorage.removeItem("pedido");
+    localStorage.removeItem("totalPedido");
+    localStorage.removeItem("comanda");
+
+    window.location.href="index.html";
+
+}
+
+</script>
+
+</body>
+
+</html>
